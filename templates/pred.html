@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Loan Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<form method="post" action="/loanpost">
+    <input type="number" step="any" name="g" placeholder="Income"><br><br>
+
+    <input type="number" step="any" name="h" placeholder="Credit Score"><br><br>
+
+    <input type="number" step="any" name="i" placeholder="Loan Amount"><br><br>
+
+    <input type="number" step="any" name="j" placeholder="Employment Year"><br><br>
+
+    <input type="submit" value="Predict">
+
+    <p>{{ s }}</p>
+</form>
+
+</body>
+</html>

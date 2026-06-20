@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+form{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+form::before{
+    content: "Loan Prediction";
+    display: block;
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 25px;
+}
+
+input[type="float"],
+input[type="text"],
+input[type="number"]{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 15px;
+    background: rgba(255,255,255,0.8);
+    font-size: 15px;
+}
+
+input::placeholder{
+    color: #555;
+}
+
+input[type="submit"]{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #0077ff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover{
+    background: #0077ff;
+    color: white;
+    transform: translateY(-2px);
+}
